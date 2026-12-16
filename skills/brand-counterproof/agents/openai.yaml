@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Counterproof"
+  short_description: "이름 없이도 알아볼 수 있는 브랜드를 만들고 매체마다 검증합니다"
+  default_prompt: "$brand-counterproof로 제품이 실제로 하는 일을 바탕으로 차별화된 브랜드를 만들고, 명함과 모바일에서도 그 차이가 읽히는지 검증해 줘."

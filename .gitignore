@@ -1,0 +1,36 @@
+# Python and editors
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage*
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep briefs, model responses, browser captures and local credentials private.
+.env
+.env.*
+!.env.example
+.work/
+.private/
+build/
+dist/
+reports/
+baselines/
+artifacts/
+node_modules/
+playwright-report/
+test-results/
+*.log
+*.pem
+*.key
+*.zip
+/brand.json
+/request.json
+/operators.json
+/registry.json
+/plan.json

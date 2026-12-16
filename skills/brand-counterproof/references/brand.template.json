@@ -1,0 +1,17 @@
+{
+  "brand": "",
+  "palette": { "primary": "" },
+  "promise": { "text": "", "status": "hypothesis", "evidence": [] },
+  "claims": [],
+  "anchor": { "visual": "", "voice": "" },
+  "flex": [],
+  "forbidden": [],
+  "proofs": {
+    "no_logo": { "status": "pending", "evidence": "" },
+    "swap": { "status": "pending", "evidence": "" },
+    "resize": { "status": "pending", "evidence": "" },
+    "reduced_motion": { "status": "pending", "evidence": "" }
+  },
+  "assets": [],
+  "contrast": []
+}

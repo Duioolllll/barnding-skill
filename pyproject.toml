@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brand-counterproof"
+version = "2.0.0"
+description = "Brand decisions under test: blind critiques, design tokens, visual diffs, generation control and evidence."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+visual = ["playwright>=1.49,<2", "Pillow>=10,<14"]
+
+[project.scripts]
+brand-counterproof = "brand_counterproof.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["brand_counterproof"]
